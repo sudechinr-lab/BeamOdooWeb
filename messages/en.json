@@ -1,0 +1,92 @@
+{
+  "header": {
+    "logo": "BS",
+    "brandName": "Beam Solution",
+    "services": "Services",
+    "caseStudies": "Case Studies",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "getConsultation": "Get a Consultation"
+  },
+  "hero": {
+    "title": "Transform Your Business with Beam Solution: Odoo ERP Experts",
+    "subtitle": "Comprehensive Odoo ERP implementation, customization, and support for businesses in Thailand.",
+    "viewServices": "View Services",
+    "requestDemo": "Request Demo"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive Odoo solutions to transform your business operations",
+    "odooImplementation": {
+      "title": "Odoo ERP Implementation",
+      "description": "End-to-end setup and configuration of Odoo ERP systems tailored to your business needs."
+    },
+    "customDevelopment": {
+      "title": "Custom Development",
+      "description": "API integration and workflow customization to extend Odoo's capabilities for your unique requirements."
+    },
+    "managedServices": {
+      "title": "Managed Services",
+      "description": "Comprehensive support, maintenance, and training to ensure your team maximizes Odoo's potential."
+    }
+  },
+  "whyBeam": {
+    "title": "Why Beam Solution?",
+    "subtitle": "Your trusted partner for Odoo ERP excellence in Thailand",
+    "whyChooseUs": "Why Choose Us",
+    "localExpertise": {
+      "title": "Local Expertise",
+      "description": "Deep understanding of Thai business landscape and regulatory requirements."
+    },
+    "customFit": {
+      "title": "100% Custom-Fit Solutions",
+      "description": "Tailored Odoo implementations that align perfectly with your business processes."
+    },
+    "fastSupport": {
+      "title": "Fast Support",
+      "description": "Responsive local support team with quick turnaround times for all your needs."
+    },
+    "clientTestimonials": "Client Testimonials"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team for Odoo ERP consultation and support",
+    "getInTouch": "Get in Touch",
+    "getInTouchDesc": "Ready to transform your business with Odoo ERP? Contact us today for a free consultation.",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "addLine": "Add us on LINE",
+    "scanQr": "Scan QR code to add LINE ID",
+    "openLine": "Open LINE"
+  },
+  "caseStudies": {
+    "title": "Case Studies",
+    "subtitle": "See how we've helped businesses across different industries transform their operations with Odoo ERP",
+    "viewDetails": "View Details",
+    "realEstate": {
+      "title": "Real Estate Agency",
+      "industry": "Real Estate",
+      "description": "Complete property management system for leading real estate firm"
+    },
+    "apartment": {
+      "title": "Apartment Management",
+      "industry": "Property Management",
+      "description": "Efficient apartment rental and tenant management system"
+    },
+    "wholesale": {
+      "title": "Wholesale Distribution",
+      "industry": "Wholesale",
+      "description": "End-to-end wholesale and distribution management"
+    },
+    "logistics": {
+      "title": "Logistics Management",
+      "industry": "Logistics",
+      "description": "Complete fleet and delivery management system for logistics company"
+    },
+    "overview": "Overview",
+    "implementation": "Implementation Approach",
+    "modulesUsed": "Odoo Modules Used",
+    "features": "Complete System Features"
+  }
+}
