@@ -4,6 +4,15 @@ import { motion } from "framer-motion"
 import { useLanguage } from "@/contexts/LanguageContext"
 import odooApps from "@/lib/odoo_apps.json"
 
+interface OdooApp {
+  id: number
+  title: string
+  description: string
+  techName: string
+  iconUrl: string
+  new_url: string
+}
+
 const colors = [
   "bg-blue-500/10 text-blue-600 dark:text-blue-400",
   "bg-orange-500/10 text-orange-600 dark:text-orange-400",
@@ -26,7 +35,7 @@ const colors = [
   "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400"
 ]
 
-const applications = odooApps.map((app, index) => ({
+const applications = (odooApps as OdooApp[]).map((app, index) => ({
   id: app.id,
   techName: app.techName,
   icon: app.new_url,
